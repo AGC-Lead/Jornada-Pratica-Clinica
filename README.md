@@ -1,1 +1,1 @@
-# Jornada-Pr-tica-Cl-nica
+# Jornada-Pratica-Clinica
